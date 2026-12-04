@@ -1,0 +1,9 @@
+{
+  "riskProfile": "balanced",
+  "holdings": [
+    { "code": "005827", "name": "易方达蓝筹精选混合A", "amount": 80000 },
+    { "code": "161725", "name": "招商中证白酒指数A", "amount": 60000 },
+    { "code": "110011", "name": "易方达中小盘混合", "amount": 50000 },
+    { "code": "000198", "name": "天弘余额宝货币", "amount": 30000 }
+  ]
+}
