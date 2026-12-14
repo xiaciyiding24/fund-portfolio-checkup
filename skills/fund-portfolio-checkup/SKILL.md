@@ -1,5 +1,9 @@
 ---
 name: fund-portfolio-checkup
+display_name: "基金持仓体检"
+display_name_en: "Fund Portfolio Checkup"
+description_zh: "对中国公募基金持仓做一次结构化体检：集中度、穿透后的股债暴露、基金间重仓重叠、主题集中、组合波动率与费率拖累，按阈值给出红黄绿诊断、评分和调仓方向。适用于用户给出基金持仓（代码或名称 + 金额/占比）、持仓截图或表格，想判断配置是否合理、风险在哪、要不要调仓时，如“基金持仓体检”“看看我的基金组合”“持仓集中度”“基金重叠”“穿透看我的持仓”“我的配置有什么问题”“基金组合诊断”“帮我检查一下基金配置”。不适用于单只基金或个股择时、收益率预测、具体产品推荐、申购赎回流程咨询。"
+description_en: "A structured health check for China mutual-fund portfolios: concentration, look-through equity/bond exposure, overlapping top holdings, theme concentration, portfolio volatility and fee drag. Produces red/yellow/green diagnoses, scores and rebalancing direction using explicit thresholds. Use when the user supplies fund holdings (codes or names + amounts/weights), a holdings screenshot or table, and asks whether the allocation is sound, where the risks are, or what to adjust. Also triggers on portfolio checkup, review my fund holdings, concentration, overlap, look-through exposure. Not for single-fund or single-stock timing, return forecasting, specific product recommendations, or subscription/redemption procedures."
 description: |
   对中国公募基金持仓做一次结构化体检：集中度、穿透后的股债暴露、基金间重仓重叠、主题集中、
   组合波动率与费率拖累，按阈值给出红黄绿诊断、评分和调仓方向。Use this skill when the user
