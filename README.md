@@ -12,6 +12,19 @@
 
 ---
 
+<!-- quickstart:start -->
+## ⚡ 30 秒上手
+
+1. **让 Agent 自己装（推荐）**：把本仓库链接发给支持 `SKILL.md` 的 Agent（Claude Code / Codex / WorkBuddy 等），然后说：
+
+   > 帮我安装这个 Skill：https://github.com/xiaciyiding24/fund-portfolio-checkup。阅读 SKILL.md 后，用 fund-portfolio-checkup 给我这只基金组合做一次持仓体检。
+
+2. **或者手动加载**：`git clone https://github.com/xiaciyiding24/fund-portfolio-checkup.git`，把 `skills/fund-portfolio-checkup/` 目录放入你的 Agent Skills 目录。
+
+**环境**：Node.js ≥ 18 · 无需 npm install · [English quick start ↓](#english) · [回到顶部 ↑](#top)
+<!-- quickstart:end -->
+
+---
 一个面向**中国大陆公募基金**的 Agent Skill：给它一份持仓（基金代码 + 金额），它会做一次结构化"体检"——
 集中度、穿透后的股债暴露、基金间重仓重叠、跨基金主题集中、组合波动率与费率拖累，
 按阈值给出红黄绿诊断、评分和方向性调仓建议。
