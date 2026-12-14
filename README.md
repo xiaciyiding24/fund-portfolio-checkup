@@ -25,7 +25,7 @@
 
 **2. 下载 ZIP / Download ZIP**
 
-[![Download ZIP](https://img.shields.io/badge/Download_ZIP-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/xiaciyiding24/fund-portfolio-checkup/releases/latest/download/fund-portfolio-checkup.zip) [![All 21 Skills](https://img.shields.io/badge/All_21_Skills-0969da?style=for-the-badge&logo=github&logoColor=white)](https://github.com/xiaciyiding24/xiaciyiding24)
+[![Download ZIP](https://img.shields.io/badge/Download_ZIP-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/xiaciyiding24/fund-portfolio-checkup/releases/latest/download/fund-portfolio-checkup.zip) [![All 24 Skills](https://img.shields.io/badge/All_24_Skills-0969da?style=for-the-badge&logo=github&logoColor=white)](https://github.com/xiaciyiding24/xiaciyiding24)
 
 解压后，把`skills/fund-portfolio-checkup/` 目录放进 Agent 的 Skills 目录；也可以从命令行安装：
 
