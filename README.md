@@ -4,9 +4,9 @@
 
 ![封面：基金持仓 结构体检 — Fund Portfolio Checkup](assets/cover.png)
 
-> **中文** · 集中度、穿透后股债暴露、基金间重仓重叠、主题集中、波动率与费率拖累，一次看全。
+> **中文** · 基金持仓体检：集中度、穿透后股债暴露、基金间重仓重叠、跨基金主题集中、波动率与费率六项诊断
 >
-> **English** · Structured health check for China mutual-fund portfolios: concentration, look-through exposures, holdings overlap, theme concentration, volatility and fee drag — with red/yellow/green diagnoses and directional rebalancing advice.
+> **English** · Fund portfolio checkup: concentration, look-through equity/bond exposure, cross-fund holding overlap, theme clustering, volatility and fee drag
 
 **中文** · [English](#english)
 
