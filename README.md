@@ -137,3 +137,11 @@ Eastmoney / Tiantian Fund public pages (fund profile, asset allocation, top-ten 
 - **Metrics state their scope:** top-ten holdings cover only part of a fund, so overlap, single-stock exposure and theme share are **lower bounds**.
 
 <p align="right"><sub><a href="#top">↑ 中文 / Back to top</a></sub></p>
+
+---
+
+## License / 许可
+
+MIT License © 2026 xiaciyiding24 · 可自由使用、复制、修改、合并、发布、分发、再许可及销售，须保留版权与许可声明。见 [LICENSE](LICENSE)。
+
+<p align="right"><sub><a href="#top">↑ 中文 / Back to top</a></sub></p>

@@ -12,6 +12,10 @@ description: |
   "基金组合诊断""帮我检查一下基金配置""portfolio checkup""review my fund holdings"。
   用户只发来一串基金代码、一张持仓截图或表格并问"这样配行不行"时同样触发。
   不触发：单只基金或个股的买卖择时、收益率预测、具体产品推荐、基金申购赎回流程咨询。
+version: 1.0.0
+license: MIT
+author: "Skill of Me"
+allowed-tools: Bash, Read, Write, Edit, Glob, Grep, WebFetch, WebSearch
 ---
 
 # 基金持仓体检
